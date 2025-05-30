@@ -54,6 +54,8 @@
 /datum/antagonist/traitor/on_gain()
 	owner.special_role = job_rank
 
+	pick_employer()
+
 	if(give_uplink)
 		owner.give_uplink(silent = TRUE, antag_datum = src)
 
@@ -81,7 +83,7 @@
 				if(!length(item.restricted_roles) && !length(item.restricted_species))
 					uplink_items += item
 					continue
-				if((uplink_handler.assigned_role in item.restricted_roles) || (uplink_handler.assigned_species in item.restricted_species))
+				if((uplink_handler.assigned_role in item.restricted_roles) || (uplink_handler.assigned_species in item.restricted_species || (uplink_handler.assigned_employer in item.restricted_species))
 					uplink_items += item
 					continue
 		uplink_handler.extra_purchasable += create_uplink_sales(rand(uplink_sales_min, uplink_sales_max), /datum/uplink_category/discounts, 1, uplink_items)
@@ -89,8 +91,6 @@
 	if(give_objectives)
 		forge_traitor_objectives()
 		forge_ending_objective()
-
-	pick_employer()
 
 	return ..()
 
