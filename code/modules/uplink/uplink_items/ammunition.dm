@@ -14,6 +14,7 @@
 	uplink_item_flags = SYNDIE_TRIPS_CONTRABAND
 	purchasable_from = ~UPLINK_SERIOUS_OPS
 
+/*
 /datum/uplink_item/ammo/pistol
 	name = "9mm Magazine Case"
 	desc = "A case containing three additional 8-round 9mm magazines, compatible with the Makarov pistol, as well as \
@@ -45,6 +46,48 @@
 			Loaded with incendiary rounds which inflict little damage, but ignite the target."
 	item = /obj/item/ammo_box/magazine/m9mm/fire
 	cost = 2
+	purchasable_from = ~UPLINK_ALL_SYNDIE_OPS
+*/
+
+/datum/uplink_item/ammo/pistol_10mm
+	name = "10mm Magazine Case"
+	desc = "A case containing three additional 8-round 10mm magazines, compatible with the Ansem pistol, as well as \
+			a box of loose 10mm ammunition."
+	item = /obj/item/storage/toolbox/guncase/ammunition_10mm
+	cost = 2
+	purchasable_from = ~UPLINK_ALL_SYNDIE_OPS
+	uplink_item_flags = SYNDIE_TRIPS_CONTRABAND
+
+/datum/uplink_item/ammo/pistol_10mm_ap
+	name = "10mm Armour Piercing Magazine"
+	desc = "An additional 8-round 10mm magazine, compatible with the Ansem pistol. \
+			These rounds are less effective at injuring the target but penetrate protective gear."
+	item = /obj/item/ammo_box/magazine/m10mm/ap
+	cost = 1
+	purchasable_from = ~UPLINK_ALL_SYNDIE_OPS
+
+/datum/uplink_item/ammo/pistol_10mm_hp
+	name = "10mm Hollow Point Magazine"
+	desc = "An additional 8-round 10mm magazine, compatible with the Ansem pistol. \
+			These rounds are more damaging but ineffective against armour."
+	item = /obj/item/ammo_box/magazine/m10mm/hp
+	cost = 1
+	purchasable_from = ~UPLINK_ALL_SYNDIE_OPS
+
+/datum/uplink_item/ammo/pistol_10mm_fire
+	name = "10mm Incendiary Magazine"
+	desc = "An additional 8-round 10mm magazine, compatible with the Ansem pistol. \
+			Loaded with incendiary rounds which inflict little damage, but ignite the target."
+	item = /obj/item/ammo_box/magazine/m10mm/fire
+	cost = 1
+	purchasable_from = ~UPLINK_ALL_SYNDIE_OPS
+
+/datum/uplink_item/ammo/pistol_10mm_ihdf
+	name = "10mm Incendiary Magazine"
+	desc = "An additional 8-round 10mm magazine, compatible with the Ansem pistol. \
+			Loaded with IHDF rounds which not lethally neutralize the target target."
+	item = /obj/item/ammo_box/magazine/m10mm/ihdf
+	cost = 1
 	purchasable_from = ~UPLINK_ALL_SYNDIE_OPS
 
 /datum/uplink_item/ammo/revolver

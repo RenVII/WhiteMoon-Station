@@ -17,12 +17,23 @@
 	surplus = 10
 	purchasable_from = ~UPLINK_SERIOUS_OPS
 
+/*
 /datum/uplink_item/dangerous/pistol
 	name = "Makarov Pistol Case"
 	desc = "A weapon case containing an unknown variant of the Makarov pistol, along with two spare magazines and a box of loose 9mm ammunition. \
 		Chambered in 9mm. Perfect for frequent skirmishes with security, as well as ensuring you have enough firepower to outlast the competition. \
 		While not included in the kit, the pistol is compatible with suppressors, which can be purchased separately."
 	item = /obj/item/storage/toolbox/guncase/traitor
+	cost = 7
+	purchasable_from = ~UPLINK_ALL_SYNDIE_OPS
+*/
+
+/datum/uplink_item/dangerous/pistol_10mm
+	name = "Ansem pistol 10mm Pistol Case"
+	desc = "The spiritual successor of the Makarov, along with spare magazine. \
+			Chambered in 10mm. Perfect for frequent skirmishes with security, as well as ensuring you have enough firepower to outlast the competition. \
+			While not included in the kit, the pistol is compatible with suppressors, which can be purchased separately."
+	item = /obj/item/storage/toolbox/guncase/clandestine
 	cost = 7
 	purchasable_from = ~UPLINK_ALL_SYNDIE_OPS
 

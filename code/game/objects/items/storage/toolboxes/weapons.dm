@@ -178,6 +178,11 @@
 	weapon_to_spawn = /obj/item/gun/ballistic/automatic/pistol/clandestine
 	extra_to_spawn = /obj/item/ammo_box/magazine/m10mm
 
+/obj/item/storage/toolbox/guncase/ammunition_10mm
+	name = "Clandestine 10mm magazine case"
+	weapon_to_spawn = /obj/item/ammo_box/magazine/m10mm
+	extra_to_spawn = /obj/item/ammo_box/c10mm
+
 /obj/item/storage/toolbox/guncase/m90gl
 	name = "m-90gl gun case"
 	weapon_to_spawn = /obj/item/gun/ballistic/automatic/m90

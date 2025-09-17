@@ -92,6 +92,11 @@
 	MAGAZINE_TYPE_ARMORPIERCE
 	ammo_type = /obj/item/ammo_casing/c10mm/ap
 
+/obj/item/ammo_box/magazine/m10mm/ihdf
+	name = "pistol magazine (10mm IHDF)"
+	ammo_type = /obj/item/ammo_casing/c10mm/ihdf
+
+
 // Regal Condor (10mm) //
 
 /obj/item/ammo_box/magazine/r10mm
